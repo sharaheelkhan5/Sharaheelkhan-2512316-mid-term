@@ -1,0 +1,47 @@
+*{
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.profile{
+        background-color: bisque;
+        height: 500px;
+        width: 400px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 10px;
+        position: relative;
+        flex-direction: column;
+
+}
+.image{
+        height: 170px;
+        width: 170px;
+        border-radius: 45%;
+        margin-bottom: 20%;
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+}
+img{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+
+.personal-info{
+    display: flex;
+    align-items: center;
+    padding: 30%;
+    justify-content: center;
+    margin-bottom: 50%;
+}
+.social{
+    justify-content: space-evenly;
+}
